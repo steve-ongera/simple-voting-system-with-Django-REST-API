@@ -1,0 +1,14 @@
+D:\BACKUP\Complete Projects\Voting_system_RESTfulApis\voting\voting\bin\Debug\net8.0\voting.exe
+D:\BACKUP\Complete Projects\Voting_system_RESTfulApis\voting\voting\bin\Debug\net8.0\voting.deps.json
+D:\BACKUP\Complete Projects\Voting_system_RESTfulApis\voting\voting\bin\Debug\net8.0\voting.runtimeconfig.json
+D:\BACKUP\Complete Projects\Voting_system_RESTfulApis\voting\voting\bin\Debug\net8.0\voting.dll
+D:\BACKUP\Complete Projects\Voting_system_RESTfulApis\voting\voting\bin\Debug\net8.0\voting.pdb
+D:\BACKUP\Complete Projects\Voting_system_RESTfulApis\voting\voting\obj\Debug\net8.0\voting.GeneratedMSBuildEditorConfig.editorconfig
+D:\BACKUP\Complete Projects\Voting_system_RESTfulApis\voting\voting\obj\Debug\net8.0\voting.AssemblyInfoInputs.cache
+D:\BACKUP\Complete Projects\Voting_system_RESTfulApis\voting\voting\obj\Debug\net8.0\voting.AssemblyInfo.cs
+D:\BACKUP\Complete Projects\Voting_system_RESTfulApis\voting\voting\obj\Debug\net8.0\voting.csproj.CoreCompileInputs.cache
+D:\BACKUP\Complete Projects\Voting_system_RESTfulApis\voting\voting\obj\Debug\net8.0\voting.dll
+D:\BACKUP\Complete Projects\Voting_system_RESTfulApis\voting\voting\obj\Debug\net8.0\refint\voting.dll
+D:\BACKUP\Complete Projects\Voting_system_RESTfulApis\voting\voting\obj\Debug\net8.0\voting.pdb
+D:\BACKUP\Complete Projects\Voting_system_RESTfulApis\voting\voting\obj\Debug\net8.0\voting.genruntimeconfig.cache
+D:\BACKUP\Complete Projects\Voting_system_RESTfulApis\voting\voting\obj\Debug\net8.0\ref\voting.dll
